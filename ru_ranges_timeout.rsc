@@ -4188,6 +4188,7 @@
 /ip firewall address-list add list=RU address=109.68.208.0/21 comment=RIPE-RU timeout=2592000
 /ip firewall address-list add list=RU address=109.69.16.0/20 comment=RIPE-RU timeout=2592000
 /ip firewall address-list add list=RU address=109.69.72.0/21 comment=RIPE-RU timeout=2592000
+/ip firewall address-list add list=RU address=109.69.176.0/21 comment=RIPE-RU timeout=2592000
 /ip firewall address-list add list=RU address=109.70.24.0/21 comment=RIPE-RU timeout=2592000
 /ip firewall address-list add list=RU address=109.70.75.0/24 comment=RIPE-RU timeout=2592000
 /ip firewall address-list add list=RU address=109.70.184.0/21 comment=RIPE-RU timeout=2592000
